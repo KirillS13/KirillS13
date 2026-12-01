@@ -34,5 +34,5 @@ A full-stack ticket reservation platform built to prevent race conditions under 
 
 ### 📫 Get in Touch
 
-* **Telegram:** [@твой_ник](https://t.me/твой_ник)
-* **Email:** твоя_почта@gmail.com
+* **Telegram:** [@KaBaN4Ik_2](https://t.me/@KaBaN4Ik_2)
+* **Email:** furtunaceril@gmail.com
